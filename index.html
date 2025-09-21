@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Fave Icon -->
+    <link rel="shortcut icon" href="./img/favicon.png" type="image/x-icon" />
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Mealify</title>
+    <link rel="stylesheet" href="./style.css" />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- nav bar -->
+    <nav>
+      <div class="container">
+        <a class="logo" href="#">Mealify</a>
+        <div class="links">
+          <ul>
+            <li>
+              <i id="close-btn" class="fa-solid fa-xmark"></i>
+            </li>
+            <li>
+              <a href="#">Home</a>
+            </li>
+            <li>
+              <a href="#">Chefs</a>
+            </li>
+            <li>
+              <a href="#">Gallery</a>
+            </li>
+            <li>
+              <a href="#">Contact</a>
+            </li>
+          </ul>
+        </div>
+        <div class="icons">
+          <i id="menu" class="fa-solid fa-bars"></i>
+          <i id="icon-togle" class="fa-solid fa-moon"></i>
+        </div>
+      </div>
+    </nav>
+
+    <!-- main section -->
+    <section id="hero">
+      <div class="container">
+        <div class="left-content">
+          <h1>
+            Enjoy Your Healthy <br />
+            Delicious Food
+          </h1>
+          <p>
+            Sed autem laudantium dolores. Voluptatem itaque ea consequatur
+            eveniet. Eum quas beatae cumque eum quaerat.
+          </p>
+          <div class="btns">
+            <a href="#">Book a Table</a>
+            <a href="#">
+              <div class="icon">
+                <i class="fa-solid fa-play"></i>
+              </div>
+              Watch a Video
+            </a>
+          </div>
+        </div>
+        <div class="right-img">
+          <img src="./img/hero-img.png" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <!-- chefs -->
+
+    <section id="chefs">
+      <div class="container">
+        <div class="header">
+          <h2>CHEFS</h2>
+          <h3>Our <span>Proffesional</span> Chefs</h3>
+        </div>
+        <div class="items">
+          <div class="item">
+            <div class="img">
+              <img src="./img/chefs-1.jpg" alt="" />
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+                <path
+                  fill-opacity="1"
+                  d="M0,288L26.7,277.3C53.3,267,107,245,160,245.3C213.3,245,267,267,320,240C373.3,213,427,139,480,128C533.3,117,587,171,640,181.3C693.3,192,747,160,800,138.7C853.3,117,907,107,960,117.3C1013.3,128,1067,160,1120,144C1173.3,128,1227,64,1280,53.3C1333.3,43,1387,85,1413,106.7L1440,128L1440,320L1413.3,320C1386.7,320,1333,320,1280,320C1226.7,320,1173,320,1120,320C1066.7,320,1013,320,960,320C906.7,320,853,320,800,320C746.7,320,693,320,640,320C586.7,320,533,320,480,320C426.7,320,373,320,320,320C266.7,320,213,320,160,320C106.7,320,53,320,27,320L0,320Z"
+                ></path>
+              </svg>
+            </div>
+            <div class="body-content">
+              <h4>Walter White</h4>
+              <p>Master Chef</p>
+              <p>
+                Velit aut quia fugit et et. Dolorum ea voluptate vel tempore
+                tenetur ipsa quae aut. Ipsum exercitationem iure minima enim
+                corporis et voluptate.
+              </p>
+            </div>
+            <div class="icon-links">
+              <i class="fa-brands fa-facebook-f"></i>
+              <i class="fa-brands fa-x-twitter"></i>
+              <i class="fa-brands fa-instagram"></i>
+              <i class="fa-brands fa-linkedin"></i>
+            </div>
+          </div>
+          <div class="item">
+            <div class="img">
+              <img src="./img/chefs-2.jpg" alt="" />
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+                <path
+                  fill-opacity="1"
+                  d="M0,288L26.7,277.3C53.3,267,107,245,160,245.3C213.3,245,267,267,320,240C373.3,213,427,139,480,128C533.3,117,587,171,640,181.3C693.3,192,747,160,800,138.7C853.3,117,907,107,960,117.3C1013.3,128,1067,160,1120,144C1173.3,128,1227,64,1280,53.3C1333.3,43,1387,85,1413,106.7L1440,128L1440,320L1413.3,320C1386.7,320,1333,320,1280,320C1226.7,320,1173,320,1120,320C1066.7,320,1013,320,960,320C906.7,320,853,320,800,320C746.7,320,693,320,640,320C586.7,320,533,320,480,320C426.7,320,373,320,320,320C266.7,320,213,320,160,320C106.7,320,53,320,27,320L0,320Z"
+                ></path>
+              </svg>
+            </div>
+            <div class="body-content">
+              <h4>Walter White</h4>
+              <p>Master Chef</p>
+              <p>
+                Velit aut quia fugit et et. Dolorum ea voluptate vel tempore
+                tenetur ipsa quae aut. Ipsum exercitationem iure minima enim
+                corporis et voluptate.
+              </p>
+            </div>
+            <div class="icon-links">
+              <i class="fa-brands fa-facebook-f"></i>
+              <i class="fa-brands fa-x-twitter"></i>
+              <i class="fa-brands fa-instagram"></i>
+              <i class="fa-brands fa-linkedin"></i>
+            </div>
+          </div>
+          <div class="item">
+            <div class="img">
+              <img src="./img/chefs-3.jpg" alt="" />
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+                <path
+                  fill-opacity="1"
+                  d="M0,288L26.7,277.3C53.3,267,107,245,160,245.3C213.3,245,267,267,320,240C373.3,213,427,139,480,128C533.3,117,587,171,640,181.3C693.3,192,747,160,800,138.7C853.3,117,907,107,960,117.3C1013.3,128,1067,160,1120,144C1173.3,128,1227,64,1280,53.3C1333.3,43,1387,85,1413,106.7L1440,128L1440,320L1413.3,320C1386.7,320,1333,320,1280,320C1226.7,320,1173,320,1120,320C1066.7,320,1013,320,960,320C906.7,320,853,320,800,320C746.7,320,693,320,640,320C586.7,320,533,320,480,320C426.7,320,373,320,320,320C266.7,320,213,320,160,320C106.7,320,53,320,27,320L0,320Z"
+                ></path>
+              </svg>
+            </div>
+            <div class="body-content">
+              <h4>Walter White</h4>
+              <p>Master Chef</p>
+              <p>
+                Velit aut quia fugit et et. Dolorum ea voluptate vel tempore
+                tenetur ipsa quae aut. Ipsum exercitationem iure minima enim
+                corporis et voluptate.
+              </p>
+            </div>
+            <div class="icon-links">
+              <i class="fa-brands fa-facebook-f"></i>
+              <i class="fa-brands fa-x-twitter"></i>
+              <i class="fa-brands fa-instagram"></i>
+              <i class="fa-brands fa-linkedin"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="container">
+        <div class="header">
+          <h2>GALLERY</h2>
+          <h3>Check <span>Our Gallery</span></h3>
+        </div>
+        <div class="items-food">
+          <div class="item1-food">
+            <img src="./img/meal-1.jpg" alt="" />
+            <div class="overlay">
+              <h5>Special Meal</h5>
+              <p>Irresistible taste Irresistible taste</p>
+            </div>
+          </div>
+
+          <div class="item2-food">
+            <img src="./img/meal-2.jpg" alt="" />
+            <div class="overlay">
+              <h5>Healthy Meal</h5>
+              <p>Fresh and tasty Irresistible taste</p>
+            </div>
+          </div>
+
+          <div class="item3-food">
+            <img src="./img/meal-3.jpg" alt="" />
+            <div class="overlay">
+              <h5>Signature Dish</h5>
+              <p>Unique flavors Irresistible taste</p>
+            </div>
+          </div>
+
+          <div class="item4-food">
+            <img src="./img/meal-4.jpg" alt="" />
+            <div class="overlay">
+              <h5>Family Meal</h5>
+              <p>Made to share Irresistible taste</p>
+            </div>
+          </div>
+
+          <div class="item5-food">
+            <img src="./img/meal-5.jpg" alt="" />
+            <div class="overlay">
+              <h5>Seafood Dish</h5>
+              <p>Fresh from the sea Irresistible taste</p>
+            </div>
+          </div>
+
+          <div class="item6-food">
+            <img src="./img/meal-6.jpg" alt="" />
+            <div class="overlay">
+              <h5>Quick Snack</h5>
+              <p>Light & filling Irresistible taste</p>
+            </div>
+          </div>
+
+          <div class="item7-food">
+            <img src="./img/meal-7.jpg" alt="" />
+            <div class="overlay">
+              <h5>Dessert</h5>
+              <p>Sweet delight Irresistible taste</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="header">
+          <h2>Contact</h2>
+          <h3>Need Help? <span>Contact Us</span></h3>
+        </div>
+
+        <!-- Map -->
+        <div class="map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d9470.896136401818!2d31.23219280332647!3d30.754842147272996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sar!2seg!4v1758467734025!5m2!1sar!2seg"
+            width="600"
+            height="450"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+
+        <!-- Info Boxes -->
+        <div class="info-boxes">
+          <div class="info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Our Address</h4>
+              <p>A108 Adam Street, New York, NY 535022</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Email Us</h4>
+              <p>contact@example.com</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <i class="fas fa-phone-alt"></i>
+            <div>
+              <h4>Call Us</h4>
+              <p>+1 5589 55488 55</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <i class="fas fa-clock"></i>
+            <div>
+              <h4>Opening Hours</h4>
+              <p>
+                <strong>Mon-Sat:</strong> 11AM - 23PM<br /><strong
+                  >Sunday:</strong
+                >
+                Closed
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form class="contact-form">
+          <div class="form-group">
+            <input type="text" placeholder="Your Name" />
+            <input type="email" placeholder="Your Email" />
+          </div>
+          <div class="form-group2">
+            <input type="text" placeholder="Subject" />
+            <textarea placeholder="Message"></textarea>
+          </div>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <!-- About -->
+        <div class="about">
+          <h3>Mealify</h3>
+          <p>
+            Mealify is a restaurant landing page that offers a delicious dining
+            experience to its customers.
+          </p>
+          <div class="social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="newsletter">
+          <h3>Subscribe our Newsletter</h3>
+          <p>Don’t miss out on our latest menu updates and exclusive offers.</p>
+          <form>
+            <input type="email" placeholder="Enter Your Email Address" />
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="link">
+          <h3>Quick Links</h3>
+          <ul>
+            <div>
+              <li><a href="#">> Menu</a></li>
+              <li><a href="#">> About Us</a></li>
+              <li><a href="#">> Testimonial</a></li>
+            </div>
+            <div>
+              <li><a href="#">> Promo</a></li>
+              <li><a href="#">> Contact</a></li>
+              <li><a href="#">> Our Partners</a></li>
+            </div>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="contact">
+          <h3>Get in Touch</h3>
+          <p>A108 Adam Street, New York, NY 535022</p>
+          <p>Email: contact@example.com</p>
+          <p>Phone: +1 5589 55488 55</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
